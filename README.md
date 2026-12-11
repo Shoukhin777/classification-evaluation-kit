@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Evaluate classification accuracy, abstentions, confusion counts and per-class precision, recall and F1.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Declared labels and expected/predicted classification cases |
+| Output | Confusion matrix, coverage, accuracy and class metrics |
+| Limits | Evaluates supplied labels, not factual truthfulness or free-text quality. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py cases.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Classification #Evaluation #MachineLearning #Metrics #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Evaluate labeled classification results, abstentions, confusion counts, per-class scores and macro F1 offline.
 
 ## Usage (Python 3.10+)

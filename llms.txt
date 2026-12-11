@@ -1,0 +1,28 @@
+# Classification Evaluation Kit
+
+> Evaluate classification accuracy, abstentions, confusion counts and per-class precision, recall and F1.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Declared labels and expected/predicted classification cases
+- Outputs: Confusion matrix, coverage, accuracy and class metrics
+- Example: `python tool.py cases.json`
+- Limitations: Evaluates supplied labels, not factual truthfulness or free-text quality.
+- Topics: classification, evaluation, machine-learning, metrics, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
